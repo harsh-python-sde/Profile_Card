@@ -1,37 +1,642 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f5f9">
-<meta name="referrer" content="no-referrer">
-<title>Harsh Prajapati — Full Stack Developer</title>
-<style>
-:root{color-scheme:light;--page:#f3f5f9;--card:#fff;--text:#192238;--muted:#65718a;--border:#e5e9f1;--accent:#5267df;--accent-strong:#3c50c7;--soft:#eef0ff;--shadow:0 24px 70px #1e2d501a,0 3px 12px #1e2d500d;--focus:#7185ff} :root[data-theme=dark]{color-scheme:dark;--page:#101521;--card:#192131;--text:#f1f4fc;--muted:#a4afc3;--border:#2c374a;--accent:#a1adff;--accent-strong:#c0c8ff;--soft:#282f50;--shadow:0 24px 70px #0005,0 3px 12px #0003;--focus:#b3bdff}*{box-sizing:border-box}body{min-height:100vh;margin:0;display:flex;align-items:center;justify-content:center;padding:28px 18px;background:var(--page);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .25s,color .25s}button,select{font:inherit}.shell{width:min(100%,520px);margin:auto}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.language-wrap{display:flex;align-items:center;gap:9px}.toolbar-label{flex:none;white-space:nowrap;color:var(--muted);font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.theme-toggle,.language-select{min-height:44px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:var(--text)}.theme-toggle{flex:none;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 14px;cursor:pointer;transition:.2s}.theme-toggle:hover{border-color:var(--accent);transform:translateY(-1px)}.language-wrap{display:flex;align-items:center;gap:9px}.language-wrap label{color:var(--muted);font-size:.75rem;font-weight:700;letter-spacing:.04em}.language-select{width:145px;min-width:0;padding:0 10px;cursor:pointer}.card{overflow:hidden;border:1px solid var(--border);border-radius:24px;background:var(--card);box-shadow:var(--shadow);transition:background .25s,border-color .25s}.card-main{padding:36px 38px 30px;text-align:center}.avatar{width:88px;height:88px;display:grid;place-items:center;margin:0 auto 20px;border-radius:27px;background:linear-gradient(145deg,#7888ff,#4c5dce);box-shadow:0 12px 26px #5267df40;color:white;font-size:1.75rem;font-weight:800;letter-spacing:-.06em}h1{margin:0;font-size:clamp(1.7rem,5vw,2.05rem);letter-spacing:-.045em;line-height:1.2}.role{margin:10px 0 0;color:var(--accent);font-size:1rem;font-weight:700}.bio{max-width:390px;margin:20px auto 0;color:var(--muted);font-size:.96rem;line-height:1.75}.skills{margin-top:27px}.skills h2{margin:0 0 13px;color:var(--muted);font-size:.73rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}.badge{padding:8px 14px;border:1px solid var(--border);border-radius:999px;background:var(--soft);color:var(--accent-strong);font-size:.85rem;font-weight:700}.card-footer{display:flex;justify-content:center;min-height:76px;padding:15px 24px;border-top:1px solid var(--border);background:color-mix(in srgb,var(--card),var(--page) 28%)}.listen-button{min-width:126px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 17px;border:0;border-radius:12px;background:var(--accent);color:white;font-weight:750;cursor:pointer;transition:.2s}:root[data-theme=dark] .listen-button{color:#14182a}.listen-button:hover{background:var(--accent-strong);transform:translateY(-1px)}.listen-button:disabled{cursor:wait;opacity:.72;transform:none}.status{min-height:1.3em;margin:14px 4px 0;color:var(--muted);font-size:.8rem;line-height:1.5;text-align:center}.status.error{color:#c34b56}:root[data-theme=dark] .status.error{color:#ff9da4}.spinner{width:15px;height:15px;display:inline-block;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-3px;margin-inline-end:6px}.speaking-dot{width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1s ease-in-out infinite}button:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3;transform:scale(.75)}}@media(max-width:480px){body{padding:18px 14px}.toolbar{align-items:end}.toolbar-label{display:none}.language-select{width:104px;min-width:0}.theme-toggle{padding:0 9px;font-size:.88rem}.language-wrap{gap:6px}.card-main{padding:30px 22px 26px}.avatar{width:78px;height:78px;border-radius:24px}.bio{font-size:.92rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f3f5f9">
+  <meta name="referrer" content="no-referrer">
+  <title>Harsh Prajapati — Full Stack Developer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f3f5f9;
+      --card: #fff;
+      --text: #192238;
+      --muted: #65718a;
+      --border: #e5e9f1;
+      --accent: #5267df;
+      --accent-strong: #3c50c7;
+      --soft: #eef0ff;
+      --shadow: 0 24px 70px #1e2d501a, 0 3px 12px #1e2d500d;
+      --focus: #7185ff;
+    }
+
+    :root[data-theme=dark] {
+      color-scheme: dark;
+      --page: #101521;
+      --card: #192131;
+      --text: #f1f4fc;
+      --muted: #a4afc3;
+      --border: #2c374a;
+      --accent: #a1adff;
+      --accent-strong: #c0c8ff;
+      --soft: #282f50;
+      --shadow: 0 24px 70px #0005, 0 3px 12px #0003;
+      --focus: #b3bdff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+      background: var(--page);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      transition: background .25s, color .25s;
+    }
+
+    button, select {
+      font: inherit;
+    }
+
+    .shell {
+      width: min(100%, 520px);
+      margin: auto;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .language-wrap {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .toolbar-label {
+      flex: none;
+      white-space: nowrap;
+      color: var(--muted);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .theme-toggle, .language-select {
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--card);
+      color: var(--text);
+    }
+
+    .theme-toggle {
+      flex: none;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 14px;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .language-wrap label {
+      color: var(--muted);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    .language-select {
+      width: 145px;
+      min-width: 0;
+      padding: 0 10px;
+      cursor: pointer;
+    }
+
+    .card {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+      transition: background .25s, border-color .25s;
+    }
+
+    .card-main {
+      padding: 36px 38px 30px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 20px;
+      border-radius: 27px;
+      background: linear-gradient(145deg, #7888ff, #4c5dce);
+      box-shadow: 0 12px 26px #5267df40;
+      color: white;
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -.06em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.7rem, 5vw, 2.05rem);
+      letter-spacing: -.045em;
+      line-height: 1.2;
+    }
+
+    .role {
+      margin: 10px 0 0;
+      color: var(--accent);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .bio {
+      max-width: 390px;
+      margin: 20px auto 0;
+      color: var(--muted);
+      font-size: .96rem;
+      line-height: 1.75;
+    }
+
+    .skills {
+      margin-top: 27px;
+    }
+
+    .skills h2 {
+      margin: 0 0 13px;
+      color: var(--muted);
+      font-size: .73rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+    }
+
+    .badge {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--accent-strong);
+      font-size: .85rem;
+      font-weight: 700;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: center;
+      min-height: 76px;
+      padding: 15px 24px;
+      border-top: 1px solid var(--border);
+      background: color-mix(in srgb, var(--card), var(--page) 28%);
+    }
+
+    .listen-button {
+      min-width: 126px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 17px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--accent);
+      color: white;
+      font-weight: 750;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    :root[data-theme=dark] .listen-button {
+      color: #14182a;
+    }
+
+    .listen-button:hover {
+      background: var(--accent-strong);
+      transform: translateY(-1px);
+    }
+
+    .listen-button:disabled {
+      cursor: wait;
+      opacity: .72;
+      transform: none;
+    }
+
+    .status {
+      min-height: 1.3em;
+      margin: 14px 4px 0;
+      color: var(--muted);
+      font-size: .8rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .status.error {
+      color: #c34b56;
+    }
+
+    :root[data-theme=dark] .status.error {
+      color: #ff9da4;
+    }
+
+    .spinner {
+      width: 15px;
+      height: 15px;
+      display: inline-block;
+      border: 2px solid currentColor;
+      border-right-color: transparent;
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+      vertical-align: -3px;
+      margin-inline-end: 6px;
+    }
+
+    .speaking-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      animation: pulse 1s ease-in-out infinite;
+    }
+
+    button:focus-visible, select:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes pulse {
+      50% { opacity: .3; transform: scale(.75); }
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 18px 14px; }
+      .toolbar { align-items: end; }
+      .toolbar-label { display: none; }
+      .language-select { width: 104px; min-width: 0; }
+      .theme-toggle { padding: 0 9px; font-size: .88rem; }
+      .language-wrap { gap: 6px; }
+      .card-main { padding: 30px 22px 26px; }
+      .avatar { width: 78px; height: 78px; border-radius: 24px; }
+      .bio { font-size: .92rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
-<body><main class="shell">
-<div class="toolbar"><span class="toolbar-label">Personal profile</span><div class="language-wrap"><label for="language">Language</label><select class="language-select" id="language" aria-label="Choose profile language"><option value="en-US">English</option><optgroup label="Indian Languages"><option value="hi-IN">Hindi</option><option value="mr-IN">Marathi</option><option value="gu-IN">Gujarati</option><option value="ta-IN">Tamil</option><option value="te-IN">Telugu</option><option value="bn-IN">Bengali</option><option value="kn-IN">Kannada</option><option value="ml-IN">Malayalam</option><option value="pa-IN">Punjabi</option></optgroup><optgroup label="Global Languages"><option value="es-ES">Spanish</option><option value="fr-FR">French</option><option value="de-DE">German</option><option value="ja-JP">Japanese</option><option value="ko-KR">Korean</option><option value="pt-BR">Portuguese</option><option value="ru-RU">Russian</option><option value="it-IT">Italian</option><option value="zh-CN">Chinese</option></optgroup></select></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode"><span id="themeIcon" aria-hidden="true">◐</span><span id="themeLabel">Dark mode</span></button></div>
-<article class="card" id="profileCard" dir="ltr" aria-labelledby="name"><section class="card-main"><div class="avatar" aria-label="Harsh Prajapati initials">HP</div><h1 id="name">Harsh Prajapati</h1><p class="role" id="role">Full Stack Developer</p><p class="bio" id="bio">I build scalable backend systems and cloud-ready architecture.<br> I create modern full-stack web applications that grow with your needs.</p><section class="skills" aria-labelledby="skillsHeading"><h2 id="skillsHeading">Technical skills</h2><div class="badges" id="skills"><span class="badge">Python</span><span class="badge">React</span><span class="badge">AWS</span></div></section></section><div class="card-footer"><button class="listen-button" id="listenButton" type="button" aria-label="Listen to profile"><span aria-hidden="true">▶</span><span id="listenLabel">Listen</span></button></div></article><p class="status" id="status" role="status" aria-live="polite"></p>
-</main>
-<script>
-(()=>{
- const original={name:"Harsh Prajapati",role:"Full Stack Developer",bio:"I build scalable backend systems and cloud-ready architecture. I create modern full-stack web applications that grow with your needs.",skillsHeading:"Technical skills",darkMode:"Dark mode",lightMode:"Light mode",listen:"Listen",stop:"Stop"};
- const names={"en-US":"English","hi-IN":"Hindi","mr-IN":"Marathi","gu-IN":"Gujarati","ta-IN":"Tamil","te-IN":"Telugu","bn-IN":"Bengali","kn-IN":"Kannada","ml-IN":"Malayalam","pa-IN":"Punjabi","es-ES":"Spanish","fr-FR":"French","de-DE":"German","ja-JP":"Japanese","ko-KR":"Korean","pt-BR":"Portuguese","ru-RU":"Russian","it-IT":"Italian","zh-CN":"Chinese"},cache=new Map(),$=id=>document.getElementById(id),root=document.documentElement,card=$("profileCard"),select=$("language"),status=$("status"),themeBtn=$("themeToggle"),listenBtn=$("listenButton");let lang="en-US",run=0,voiceTimer=null,voiceListener=null,listeningLabel="Listen",stoppingLabel="Stop";
- function cleanTranslation(value){return value.replace(/<x\b[^>]*\/?\s*>/gi,"").replace(/&lt;\/?x\b[^&]*&gt;/gi,"").replace(/\s+/g," ").trim()}
- function say(message="",error=false){status.textContent=message;status.classList.toggle("error",error)}
- function theme(value){root.dataset.theme=value;const dark=value==="dark";$("themeLabel").textContent=dark?"Light mode":"Dark mode";$("themeIcon").textContent=dark?"☼":"◐";themeBtn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");document.querySelector('meta[name="theme-color"]').content=dark?"#101521":"#f3f5f9"}
- let saved=null;try{saved=localStorage.getItem("profile-card-theme")}catch(_){}theme(saved==="dark"||saved==="light"?saved:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));themeBtn.addEventListener("click",()=>{const value=root.dataset.theme==="dark"?"light":"dark";theme(value);try{localStorage.setItem("profile-card-theme",value)}catch(_){}});
- function isIndian(code){return code.endsWith("-IN")}
- let activeAudio=null;
- function stop(){if("speechSynthesis"in window)speechSynthesis.cancel();if(activeAudio){activeAudio.pause();activeAudio.currentTime=0;activeAudio=null}clearTimeout(voiceTimer);if(voiceListener&&"speechSynthesis"in window)speechSynthesis.removeEventListener("voiceschanged",voiceListener);voiceListener=null;listenBtn.disabled=false;listenBtn.innerHTML='<span aria-hidden="true">▶</span><span id="listenLabel">'+listeningLabel+'</span>';listenBtn.setAttribute("aria-label",listeningLabel)}
- function findVoice(code){const list=speechSynthesis.getVoices(),base=code.split("-")[0].toLowerCase();return list.find(v=>v.lang.toLowerCase()===code.toLowerCase())||list.find(v=>v.lang.toLowerCase().split("-")[0]===base)}
- function profileSpeechText(){return [$("name").textContent,$("role").textContent,$("bio").textContent,$("skillsHeading").textContent,[...document.querySelectorAll("#skills .badge")].map(x=>x.textContent).join(", ")].join(". ").replace(/\s+/g," ").trim()}
- function speakGoogleChunks(text,base){const chunks=[];let remaining=text;while(remaining.length>180){let cut=remaining.lastIndexOf(" ",180);if(cut<90)cut=180;chunks.push(remaining.slice(0,cut));remaining=remaining.slice(cut).trim()}if(remaining)chunks.push(remaining);let index=0;const next=()=>{if(index>=chunks.length){stop();say();return}const query="https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl="+encodeURIComponent(base)+"&q="+encodeURIComponent(chunks[index++]);const audio=new Audio(query);activeAudio=audio;audio.onended=next;audio.onerror=()=>{if(activeAudio===audio){activeAudio=null;stop();say("Audio playback could not be loaded. The translated text is still available.",true)}};audio.play().catch(()=>{if(activeAudio===audio){activeAudio=null;stop();say("Audio playback could not be loaded. The translated text is still available.",true)}})};listenBtn.innerHTML='<span class="speaking-dot" aria-hidden="true"></span><span id="listenLabel">'+stoppingLabel+'</span>';listenBtn.setAttribute("aria-label","Stop profile audio");say("Speaking…");next()}
- function speak(code,voice){const utterance=new SpeechSynthesisUtterance(profileSpeechText());utterance.lang=code;utterance.voice=voice;utterance.onstart=()=>{listenBtn.innerHTML='<span class="speaking-dot" aria-hidden="true"></span><span id="listenLabel">'+stoppingLabel+'</span>';listenBtn.setAttribute("aria-label","Stop profile audio");say("Speaking…")};utterance.onend=()=>{stop();say()};utterance.onerror=e=>{stop();say(e.error==="canceled"?"":"",false)};speechSynthesis.speak(utterance)}
- function play(){if(!( "speechSynthesis"in window)||!("SpeechSynthesisUtterance"in window)){if(isIndian(lang)){speakGoogleChunks(profileSpeechText(),lang.split("-")[0]);return}say("Audio playback is not supported by this browser.",true);return}stop();const code=lang;let done=false;const check=()=>{if(done||lang!==code)return;const voice=findVoice(code);if(voice){done=true;clearTimeout(voiceTimer);if(voiceListener)speechSynthesis.removeEventListener("voiceschanged",voiceListener);voiceListener=null;speak(code,voice);return}if(code==="ar-SA"){const otherArabic=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().split("-")[0]==="ar");if(otherArabic){done=true;clearTimeout(voiceTimer);if(voiceListener)speechSynthesis.removeEventListener("voiceschanged",voiceListener);voiceListener=null;speak(code,otherArabic);return}}if(isIndian(code)){done=true;clearTimeout(voiceTimer);if(voiceListener)speechSynthesis.removeEventListener("voiceschanged",voiceListener);voiceListener=null;speakGoogleChunks(profileSpeechText(),code.split("-")[0])}};say("Checking available voices…");voiceListener=check;speechSynthesis.addEventListener("voiceschanged",check);voiceTimer=setTimeout(()=>{if(done)return;check();if(done)return;done=true;if(voiceListener)speechSynthesis.removeEventListener("voiceschanged",voiceListener);voiceListener=null;say("No matching voice is installed. The translated text is still available.",true)},1800)} listenBtn.addEventListener("click",()=>{if(listenBtn.getAttribute("aria-label")==="Stop profile audio"){stop();say()}else play()});
- async function translate(text,target){const key=target+"|"+text;if(cache.has(key))return cache.get(key);const url="https://api.mymemory.translated.net/get?q="+encodeURIComponent(text)+"&langpair="+encodeURIComponent("en|"+target),res=await fetch(url);if(!res.ok)throw Error("Translation request failed");const data=await res.json(),value=data?.responseData?.translatedText;if(typeof value!=="string"||!value.trim()||(data.responseStatus&&Number(data.responseStatus)>=400))throw Error("Translation unavailable");cache.set(key,value);return value}
- async function change(){const code=select.value;lang=code;stop();card.dir="ltr";const id=++run;if(code==="en-US"){listeningLabel=original.listen;stoppingLabel=original.stop;$("name").textContent=original.name;$("role").textContent=original.role;const parts=original.bio.split(". "),bio=$("bio");bio.textContent="";bio.append(document.createTextNode(parts[0]+"."),document.createElement("br"),document.createTextNode(" "+parts.slice(1).join(". ")));$("skillsHeading").textContent=original.skillsHeading;$("themeLabel").textContent=root.dataset.theme==="dark"?original.lightMode:original.darkMode;stop();say();return}
-   say();status.innerHTML='<span class="spinner" aria-hidden="true"></span>Translating…';select.disabled=true;listenBtn.disabled=true;const target=code.split("-")[0];try{const entries=Object.entries(original),values=await Promise.all(entries.map(([,value])=>translate(value,target)));if(id!==run)return;const out=Object.fromEntries(entries.map(([key],i)=>[key,values[i]]));listeningLabel=code==="hi-IN"?"सुनें":out.listen;stoppingLabel=code==="hi-IN"?"रोकें":out.stop;$("name").textContent=cleanTranslation(out.name);$("role").textContent=code==="hi-IN"?"फुल स्टैक डेवलपर":cleanTranslation(out.role);const bio=$("bio"),sentences=out.bio.split(/(?<=[.!?。！？])\s+/);bio.textContent="";bio.append(document.createTextNode(cleanTranslation(sentences[0]||out.bio)));if(sentences.length>1)bio.append(document.createElement("br"),document.createTextNode(" "+cleanTranslation(sentences.slice(1).join(" "))));$("skillsHeading").textContent=cleanTranslation(out.skillsHeading);$("themeLabel").textContent=root.dataset.theme==="dark"?out.lightMode:out.darkMode;stop();say()}catch(_){if(id===run)say("Translation failed. Check your connection and try again.",true)}finally{if(id===run){select.disabled=false;listenBtn.disabled=false}}
- }
- select.addEventListener("change",change);
-})();
-</script></body></html>
+<body>
+  <main class="shell">
+    <div class="toolbar">
+      <span class="toolbar-label">Personal profile</span>
+      <div class="language-wrap">
+        <label for="language">Language</label>
+        <select class="language-select" id="language" aria-label="Choose profile language">
+          <option value="en-US">English</option>
+          <optgroup label="Indian Languages">
+            <option value="hi-IN">Hindi</option>
+            <option value="mr-IN">Marathi</option>
+            <option value="gu-IN">Gujarati</option>
+            <option value="ta-IN">Tamil</option>
+            <option value="te-IN">Telugu</option>
+            <option value="bn-IN">Bengali</option>
+            <option value="kn-IN">Kannada</option>
+            <option value="ml-IN">Malayalam</option>
+            <option value="pa-IN">Punjabi</option>
+          </optgroup>
+          <optgroup label="Global Languages">
+            <option value="es-ES">Spanish</option>
+            <option value="fr-FR">French</option>
+            <option value="de-DE">German</option>
+            <option value="ja-JP">Japanese</option>
+            <option value="ko-KR">Korean</option>
+            <option value="pt-BR">Portuguese</option>
+            <option value="ru-RU">Russian</option>
+            <option value="it-IT">Italian</option>
+            <option value="zh-CN">Chinese</option>
+          </optgroup>
+        </select>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <span id="themeIcon" aria-hidden="true">◐</span>
+        <span id="themeLabel">Dark mode</span>
+      </button>
+    </div>
+
+    <article class="card" id="profileCard" dir="ltr" aria-labelledby="name">
+      <section class="card-main">
+        <div class="avatar" aria-label="Harsh Prajapati initials">HP</div>
+        <h1 id="name">Harsh Prajapati</h1>
+        <p class="role" id="role">Full Stack Developer</p>
+        <p class="bio" id="bio">I build scalable backend systems and cloud-ready architecture.<br> I create modern full-stack web applications that grow with your needs.</p>
+        <section class="skills" aria-labelledby="skillsHeading">
+          <h2 id="skillsHeading">Technical skills</h2>
+          <div class="badges" id="skills">
+            <span class="badge">Python</span>
+            <span class="badge">React</span>
+            <span class="badge">AWS</span>
+          </div>
+        </section>
+      </section>
+      <div class="card-footer">
+        <button class="listen-button" id="listenButton" type="button" aria-label="Listen to profile">
+          <span aria-hidden="true">▶</span>
+          <span id="listenLabel">Listen</span>
+        </button>
+      </div>
+    </article>
+
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <script>
+    (() => {
+      const original = {
+        name: "Harsh Prajapati",
+        role: "Full Stack Developer",
+        bio: "I build scalable backend systems and cloud-ready architecture. I create modern full-stack web applications that grow with your needs.",
+        skillsHeading: "Technical skills",
+        darkMode: "Dark mode",
+        lightMode: "Light mode",
+        listen: "Listen",
+        stop: "Stop"
+      };
+
+      const cache = new Map();
+      const $ = id => document.getElementById(id);
+      const root = document.documentElement;
+      const card = $("profileCard");
+      const select = $("language");
+      const status = $("status");
+      const themeBtn = $("themeToggle");
+      const listenBtn = $("listenButton");
+
+      let lang = "en-US";
+      let run = 0;
+      let activeAudio = null;
+      let listeningLabel = "Listen";
+      let stoppingLabel = "Stop";
+
+      function cleanTranslation(value) {
+        return value.replace(/<x\b[^>]*\/?\s*>/gi, "").replace(/&lt;\/?x\b[^&]*&gt;/gi, "").replace(/\s+/g, " ").trim();
+      }
+
+      function say(message = "", error = false) {
+        status.textContent = message;
+        status.classList.toggle("error", error);
+      }
+
+      function theme(value) {
+        root.dataset.theme = value;
+        const dark = value === "dark";
+        $("themeLabel").textContent = dark ? "Light mode" : "Dark mode";
+        $("themeIcon").textContent = dark ? "☼" : "◐";
+        themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#101521" : "#f3f5f9";
+      }
+
+      let saved = null;
+      try { saved = localStorage.getItem("profile-card-theme"); } catch (_) {}
+      theme(saved === "dark" || saved === "light" ? saved : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+
+      themeBtn.addEventListener("click", () => {
+        const value = root.dataset.theme === "dark" ? "light" : "dark";
+        theme(value);
+        try { localStorage.setItem("profile-card-theme", value); } catch (_) {}
+      });
+
+      // Pre-warm voices so they are ready before the user taps Listen
+      if ("speechSynthesis" in window) {
+        speechSynthesis.getVoices();
+      }
+
+      function setSpeakingUI(isSpeaking) {
+        if (isSpeaking) {
+          listenBtn.innerHTML = '<span class="speaking-dot" aria-hidden="true"></span><span id="listenLabel">' + stoppingLabel + '</span>';
+          listenBtn.setAttribute("aria-label", "Stop profile audio");
+          say("Speaking…");
+        } else {
+          listenBtn.disabled = false;
+          listenBtn.innerHTML = '<span aria-hidden="true">▶</span><span id="listenLabel">' + listeningLabel + '</span>';
+          listenBtn.setAttribute("aria-label", listeningLabel);
+        }
+      }
+
+      function stop() {
+        if ("speechSynthesis" in window) speechSynthesis.cancel();
+        if (activeAudio) {
+          activeAudio.pause();
+          activeAudio.currentTime = 0;
+          activeAudio = null;
+        }
+        setSpeakingUI(false);
+      }
+
+      function findVoice(code) {
+        if (!("speechSynthesis" in window)) return null;
+        const list = speechSynthesis.getVoices();
+        const base = code.split("-")[0].toLowerCase();
+        return (
+          list.find(v => v.lang.toLowerCase() === code.toLowerCase()) ||
+          list.find(v => v.lang.toLowerCase().split("-")[0] === base)
+        );
+      }
+
+      function profileSpeechText() {
+        return [
+          $("name").textContent,
+          $("role").textContent,
+          $("bio").textContent,
+          $("skillsHeading").textContent,
+          [...document.querySelectorAll("#skills .badge")].map(x => x.textContent).join(", ")
+        ].join(". ").replace(/\s+/g, " ").trim();
+      }
+
+      function speakGoogleChunks(text, base) {
+        const chunks = [];
+        let remaining = text;
+        while (remaining.length > 180) {
+          let cut = remaining.lastIndexOf(" ", 180);
+          if (cut < 90) cut = 180;
+          chunks.push(remaining.slice(0, cut));
+          remaining = remaining.slice(cut).trim();
+        }
+        if (remaining) chunks.push(remaining);
+
+        let index = 0;
+        const next = () => {
+          if (index >= chunks.length) {
+            stop();
+            say();
+            return;
+          }
+          const url =
+            "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=" +
+            encodeURIComponent(base) +
+            "&q=" +
+            encodeURIComponent(chunks[index++]);
+          const audio = new Audio(url);
+          activeAudio = audio;
+          audio.onended = next;
+          audio.onerror = () => {
+            if (activeAudio === audio) {
+              activeAudio = null;
+              stop();
+              say("Audio playback could not be loaded. The translated text is still available.", true);
+            }
+          };
+          audio.play().catch(() => {
+            if (activeAudio === audio) {
+              activeAudio = null;
+              stop();
+              say("Tap Listen again to allow audio playback on this device.", true);
+            }
+          });
+        };
+
+        setSpeakingUI(true);
+        next();
+      }
+
+      function speak(code, voice) {
+        const utterance = new SpeechSynthesisUtterance(profileSpeechText());
+        utterance.lang = code;
+        utterance.voice = voice;
+        utterance.onstart = () => setSpeakingUI(true);
+        utterance.onend = () => { stop(); say(); };
+        utterance.onerror = e => { stop(); say(e.error === "canceled" ? "" : "", false); };
+        speechSynthesis.speak(utterance);
+      }
+
+      // Triggered directly inside the click handler so mobile browsers allow audio
+      function play() {
+        stop();
+        const code = lang;
+        const voice = findVoice(code);
+        if (voice && "SpeechSynthesisUtterance" in window) {
+          speak(code, voice);
+        } else {
+          speakGoogleChunks(profileSpeechText(), code.split("-")[0]);
+        }
+      }
+
+      listenBtn.addEventListener("click", () => {
+        if (listenBtn.getAttribute("aria-label") === "Stop profile audio") {
+          stop();
+          say();
+        } else {
+          play();
+        }
+      });
+
+      async function translate(text, target) {
+        const key = target + "|" + text;
+        if (cache.has(key)) return cache.get(key);
+        const url = "https://api.mymemory.translated.net/get?q=" + encodeURIComponent(text) + "&langpair=" + encodeURIComponent("en|" + target);
+        const res = await fetch(url);
+        if (!res.ok) throw Error("Translation request failed");
+        const data = await res.json();
+        const value = data?.responseData?.translatedText;
+        if (typeof value !== "string" || !value.trim() || (data.responseStatus && Number(data.responseStatus) >= 400)) {
+          throw Error("Translation unavailable");
+        }
+        cache.set(key, value);
+        return value;
+      }
+
+      async function change() {
+        const code = select.value;
+        lang = code;
+        stop();
+        card.dir = "ltr";
+        const id = ++run;
+
+        if (code === "en-US") {
+          listeningLabel = original.listen;
+          stoppingLabel = original.stop;
+          $("name").textContent = original.name;
+          $("role").textContent = original.role;
+          const parts = original.bio.split(". ");
+          const bio = $("bio");
+          bio.textContent = "";
+          bio.append(document.createTextNode(parts[0] + "."), document.createElement("br"), document.createTextNode(" " + parts.slice(1).join(". ")));
+          $("skillsHeading").textContent = original.skillsHeading;
+          $("themeLabel").textContent = root.dataset.theme === "dark" ? original.lightMode : original.darkMode;
+          stop();
+          say();
+          return;
+        }
+
+        say();
+        status.innerHTML = '<span class="spinner" aria-hidden="true"></span>Translating…';
+        select.disabled = true;
+        listenBtn.disabled = true;
+        const target = code.split("-")[0];
+
+        try {
+          const entries = Object.entries(original);
+          const values = await Promise.all(entries.map(([, value]) => translate(value, target)));
+          if (id !== run) return;
+          const out = Object.fromEntries(entries.map(([key], i) => [key, values[i]]));
+          listeningLabel = code === "hi-IN" ? "सुनें" : out.listen;
+          stoppingLabel = code === "hi-IN" ? "रोकें" : out.stop;
+          $("name").textContent = cleanTranslation(out.name);
+          $("role").textContent = code === "hi-IN" ? "फुल स्टैक डेवलपर" : cleanTranslation(out.role);
+          const bio = $("bio");
+          const sentences = out.bio.split(/(?<=[.!?。！？])\s+/);
+          bio.textContent = "";
+          bio.append(document.createTextNode(cleanTranslation(sentences[0] || out.bio)));
+          if (sentences.length > 1) {
+            bio.append(document.createElement("br"), document.createTextNode(" " + cleanTranslation(sentences.slice(1).join(" "))));
+          }
+          $("skillsHeading").textContent = cleanTranslation(out.skillsHeading);
+          $("themeLabel").textContent = root.dataset.theme === "dark" ? out.lightMode : out.darkMode;
+          stop();
+          say();
+        } catch (_) {
+          if (id === run) say("Translation failed. Check your connection and try again.", true);
+        } finally {
+          if (id === run) {
+            select.disabled = false;
+            listenBtn.disabled = false;
+          }
+        }
+      }
+
+      select.addEventListener("change", change);
+    })();
+  </script>
+</body>
+</html>
